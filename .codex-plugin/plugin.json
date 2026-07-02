@@ -1,0 +1,25 @@
+{
+  "name": "codex-hud",
+  "version": "0.1.6",
+  "description": "Patch-free local HUD tools for Codex CLI sessions.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex HUD",
+    "shortDescription": "Show a readable local HUD for Codex CLI sessions.",
+    "longDescription": "Codex HUD reads local Codex rollout logs and optional plugin hook events to render model, project, context, limits, tools, plan progress, and recent activity without patching or rebuilding Codex.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Show my current Codex HUD.",
+      "Help me configure Codex HUD.",
+      "Explain what Codex HUD is tracking."
+    ]
+  }
+}

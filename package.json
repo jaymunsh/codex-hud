@@ -1,0 +1,27 @@
+{
+  "name": "codex-hud",
+  "version": "0.1.6",
+  "private": true,
+  "description": "Patch-free local HUD tools for Codex CLI sessions.",
+  "type": "module",
+  "bin": {
+    "codex-hud": "./scripts/codex-hud.mjs",
+    "codex-with-hud": "./scripts/codex-with-hud"
+  },
+  "scripts": {
+    "test": "node test/codex-hud.test.mjs",
+    "doctor": "node scripts/codex-hud.mjs doctor",
+    "preview": "node scripts/codex-hud.mjs once --compact --no-color"
+  },
+  "keywords": [
+    "codex",
+    "codex-cli",
+    "hud",
+    "statusline",
+    "plugin"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

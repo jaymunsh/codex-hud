@@ -1,0 +1,51 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$HOME/plugins/codex-hud/scripts/codex-hud.mjs\" hook SessionStart",
+            "timeout": 5,
+            "statusMessage": "Codex HUD session marker"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$HOME/plugins/codex-hud/scripts/codex-hud.mjs\" hook UserPromptSubmit",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$HOME/plugins/codex-hud/scripts/codex-hud.mjs\" hook PostToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$HOME/plugins/codex-hud/scripts/codex-hud.mjs\" hook Stop",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
